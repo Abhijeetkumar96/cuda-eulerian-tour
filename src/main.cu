@@ -47,7 +47,7 @@ int main(int argc, char* argv[]) {
     std::uniform_int_distribution<> distr(0, G.numVert - 1); // Define the range
     int root = distr(gen); // Generate a random number within the range
 
-    root = 13;
+    root = 16;
     std::cout << "Root: " << root << std::endl;
     bool _flag = true;
 
@@ -65,7 +65,7 @@ int main(int argc, char* argv[]) {
     std::cout <<"Number of components in the input graph : " << numComp << std::endl;
 
     g_verbose = true;
-    
+    // std::vector<int> k_parent = {3,1,0,14,0,0,0,0,8,3,2,0,13,14,19,2,13,17,9,19};
     if(g_verbose) {
         std::cout << "\nParent array from main function:\n";
         int j = 0;

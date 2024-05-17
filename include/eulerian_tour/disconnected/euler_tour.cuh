@@ -77,6 +77,7 @@ public:
         CUDA_CHECK(cudaMemset(d_child_list, 0, edge_count * sizeof(int)), "Failed to initialize d_child_list");
         CUDA_CHECK(cudaMemset(d_child_count, 0, N * sizeof(int)), "Failed to initialize d_child_count");
         CUDA_CHECK(cudaMemset(d_child_num, 0, N * sizeof(int)), "Failed to initialize d_child_num");
+        CUDA_CHECK(cudaMemset(starting_index, 0, (N+1) * sizeof(int)), "Failed to initialize starting_index");
     }
 };
 

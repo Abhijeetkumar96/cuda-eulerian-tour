@@ -52,6 +52,9 @@ void populate_child_list_kernel(
             d_child_list[prefix_sum[d_parent[i]] + d_child_num[i]] = i;
             d_edge_num[prefix_sum[d_parent[i]] + d_child_num[i]] = make_int2(d_parent[i], i);
             d_edge_num[prefix_sum[d_parent[i]] + d_child_num[i] + total_edges] = make_int2(i, d_parent[i]);
+
+            printf("Index: %d, Parent: %d, ChildNum: %d, PrefixSumParent: %d, EdgeIndex: %d\n",
+               i, d_parent[i], d_child_num[i], prefix_sum[d_parent[i]], prefix_sum[d_parent[i]] + d_child_num[i]);
         }
     }
 }
